@@ -1,0 +1,10 @@
+# Model weights & checkpoints (exceeds GitHub's 100 MB limit)
+*.pt
+*.pth
+
+# Local test & Python artifacts
+test_overlay.png
+__pycache__/
+*.py[cod]
+.venv/
+venv/

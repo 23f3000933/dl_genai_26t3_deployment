@@ -1,0 +1,7 @@
+# If the Space build complains about the torch version (ZeroGPU only supports some versions),
+# replace the "torch" line with the torch line from the TA's starter requirements.txt.
+torch
+segmentation-models-pytorch==0.6.0
+timm
+numpy
+pillow
